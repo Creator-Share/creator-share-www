@@ -25,6 +25,16 @@ interface AboutUsModalProps {
   prevPath?: string
 }
 
+function USAddress() {
+  return (
+    <address className="not-italic text-gray-600 text-sm leading-relaxed">
+      234 N Legacy Ridge Dr
+      <br />
+      Liberty Lake, WA 99019
+    </address>
+  )
+}
+
 export const AboutUsModal: React.FC<AboutUsModalProps> = ({
   open,
   onClose,
@@ -144,18 +154,44 @@ export const AboutUsModal: React.FC<AboutUsModalProps> = ({
                   />
                 </Box>
 
-                <Text fontSize="2xl" fontWeight="bold" color="gray.800" mb={4}>
-                  The Creator Share Foundation
+                <Text
+                  as="h3"
+                  fontSize="xl"
+                  fontWeight="bold"
+                  color="gray.800"
+                  mb={2}
+                >
+                  Our Mission
                 </Text>
-                <Text color="gray.600" mb={4}>
-                  UK Registered Charity 1169474
+                <Text fontSize="lg" fontWeight="medium" lineHeight="1.4" color="gray.800" mb={3}>
+                  Making invisible children visible in the collective mind and
+                  heart of humanity.
                 </Text>
-                <Text color="gray.700" lineHeight="1.8" mb={8}>
+                <Text color="gray.700" lineHeight="1.8" mb={6}>
                   Creator Share connects sponsors with children in need,
                   providing education, medical care, adequate nutrition, and the
                   opportunity to pursue their hopes and dreams. One child at a
                   time, love is changing thousands of lives.
                 </Text>
+
+                <Box className="grid md:grid-cols-2 gap-4 bg-gray-50 rounded-lg p-5 border border-gray-200 mb-8 text-sm text-gray-600">
+                  <Box>
+                    <Text as="h3" fontWeight="semibold" color="gray.800" mb={1}>
+                      U.S. legal name
+                    </Text>
+                    <Text>The Creator Share Charity</Text>
+                    <Text>Formerly known as Share Africa</Text>
+                    <Text mb={2}>EIN 87-2420030</Text>
+                    <USAddress />
+                  </Box>
+                  <Box className="pt-4 border-t md:pt-0 md:pl-5 md:border-t-0 md:border-l border-gray-200">
+                    <Text as="h3" fontWeight="semibold" color="gray.800" mb={1}>
+                      UK registered charity
+                    </Text>
+                    <Text>The Creator Share Foundation</Text>
+                    <Text>Charity number 1169474</Text>
+                  </Box>
+                </Box>
 
                 {/* Tanzania website CTA */}
                 <a
@@ -264,8 +300,8 @@ export const AboutUsModal: React.FC<AboutUsModalProps> = ({
 
               <Box className="grid md:grid-cols-2 gap-6">
                 {/* Email */}
-                <Box className="bg-gray-50 rounded-lg p-6 border border-gray-200">
-                  <Text fontWeight="semibold" color="gray-800" mb={2}>
+                <Box className="md:col-span-2 bg-gray-50 rounded-lg p-6 border border-gray-200">
+                  <Text fontWeight="semibold" color="gray.800" mb={2}>
                     Email
                   </Text>
                   <a
@@ -276,10 +312,19 @@ export const AboutUsModal: React.FC<AboutUsModalProps> = ({
                   </a>
                 </Box>
 
-                {/* Address */}
                 <Box className="bg-gray-50 rounded-lg p-6 border border-gray-200">
                   <Text fontWeight="semibold" color="gray.800" mb={2}>
-                    Our Address
+                    U.S. Address
+                  </Text>
+                  <Text fontSize="sm" color="gray.600">
+                    The Creator Share Charity
+                  </Text>
+                  <USAddress />
+                </Box>
+
+                <Box className="bg-gray-50 rounded-lg p-6 border border-gray-200">
+                  <Text fontWeight="semibold" color="gray.800" mb={2}>
+                    UK Address
                   </Text>
                   <address className="not-italic text-gray-600 text-sm leading-relaxed">
                     The Creator Share Foundation
