@@ -177,7 +177,7 @@ export const AboutUsModal: React.FC<AboutUsModalProps> = ({
                 <Box className="grid md:grid-cols-2 gap-4 bg-gray-50 rounded-lg p-5 border border-gray-200 mb-8 text-sm text-gray-600">
                   <Box>
                     <Text as="h3" fontWeight="semibold" color="gray.800" mb={1}>
-                      U.S. legal name
+                      U.S. 501(c)(3)
                     </Text>
                     <Text>The Creator Share Charity</Text>
                     <Text>Formerly known as Share Africa</Text>
